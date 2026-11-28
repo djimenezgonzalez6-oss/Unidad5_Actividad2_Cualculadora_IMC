@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Calculadora de IMC</h1>
+
+    <form id="formulario">
+      <label for="estatura">Estatura (en metros):</label>
+      <input type="number" id="estatura" step="0.01" placeholder="Ejemplo: 1.70">
+      <p class="error" id="errorEstatura"></p>
+
+      <label for="peso">Peso (en kg):</label>
+      <input type="number" id="peso" step="0.1" placeholder="Ejemplo: 65">
+      <p class="error" id="errorPeso"></p>
+
+      <button type="submit">Calcular</button>
+    </form>
+
+    <div id="resultado">
+      <p>IMC: <span id="imc"></span></p>
+      <p id="interpretacion"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
